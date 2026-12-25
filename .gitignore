@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------
+# Callense: files that must NOT go to GitHub
+# ---------------------------------------------------------------
+
+# Python environment and caches (about 3 GB, rebuilt from requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# AI models and tools (about 10 GB, downloaded at setup, see README)
+runtime/
+
+# Trial output: real calls, transcripts, Excel, database. Never upload.
+trial/*
+!trial/HOW TO USE THE TRIAL.txt
+
+# Real test recordings and their checked transcripts. Never upload.
+testdata/real/
+
+# Test results are made again by the test programs; keep only the summary
+results/*
+!results/summary.md
+
+# Safety net: no recordings, Excel files or databases anywhere,
+# except the public test clips made from the free FLEURS data set
+*.m4a
+*.mp3
+*.amr
+*.wav
+*.aac
+*.3gp
+*.ogg
+*.opus
+!testdata/standin/*.m4a
+!testdata/formats/*
+*.xlsx
+*.xls
+*.csv
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Secrets and Office lock files
+.env
+*.token
+token
+~$*

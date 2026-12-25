@@ -1,0 +1,25 @@
+# Callense: Python packages (Python 3.13, Windows).
+# Install inside the project's own environment:
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# These are the exact versions tested on 25-12-2026.
+
+# speech to text
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+onnxruntime==1.32.0
+
+# who spoke when
+sherpa-onnx==2.0.4
+
+# audio, Excel, models
+numpy==2.5.5
+soundfile==0.14.0
+openpyxl==3.1.5
+huggingface_hub==2.8.0
+requests==2.34.2
+psutil==7.2.2
+
+# tests and accuracy checks
+pytest==9.2.0
+jiwer==4.0.0
+RapidFuzz==4.0.1

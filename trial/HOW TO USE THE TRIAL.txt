@@ -1,0 +1,58 @@
+CALLENSE TRIAL - how to use it (Trial, check before use)
+=========================================================
+
+Everything runs on this laptop. No internet is used.
+
+START
+1. Plug in the charger.
+2. Double-click  D:\projects\Callense\Start Callense Trial.cmd
+   A black window opens (keep it open) and the inbox folder opens.
+
+ADD A CALL
+3. Copy a call recording into the inbox folder:
+      D:\projects\Callense\trial\inbox
+   Tip: make a folder inside the inbox with the employee's name
+   (for example inbox\Asha) and copy that person's calls into it.
+   The name then appears in the Employee column.
+   Phone formats that work: m4a, mp3, amr, wav, aac, 3gp, ogg.
+4. Wait. The black window shows each step. A 5-minute call takes
+   about 1-3 minutes. Your original file is never changed or deleted.
+
+SEE THE RESULTS
+5. Open  D:\projects\Callense\trial\Callense calls - TRIAL.xlsx
+   One row per call. Every row says "Trial, check before use".
+   If Excel is open when a call finishes, the row is added after you
+   close Excel. Nothing is lost.
+6. The full transcript of each call is in
+      D:\projects\Callense\trial\transcripts
+   Words marked (?) were unclear. Check them against the recording.
+
+FIRST THING TOMORROW: THE INTERNET-OFF TEST (2 minutes)
+- Turn Wi-Fi off (and unplug any network cable).
+- Start the trial, copy in one recording, and check that its row
+  appears in Excel. Then turn Wi-Fi back on.
+
+WHAT TO CHECK ON EACH ROW (please note what is wrong)
+- Are the prices right? (compare with the recording)
+- Are employee and client the right way round?
+- Is anything in the summary, flags or details NOT said in the call?
+- Is the "Needs checking" column pointing at the real problems?
+
+IF SOMETHING GOES WRONG
+- A recording that fails shows "ERROR" in the black window and a
+  "FAILED" row in Excel. The others carry on. Details: trial\errors.log
+- To stop: close the black window. Unfinished calls continue next start.
+- Same recording copied twice: it is processed only once.
+
+TONIGHT'S TEST RESULTS are kept separately in
+   D:\projects\Callense\trial\test run 25-12-2026
+
+KNOWN LIMITS OF THE TRIAL
+- The AI sometimes puts a real amount on the wrong thing (for example
+  the wrong budget) and gives slightly different answers each run.
+  The Prices column comes from code rules; trust it over the
+  sentences in other columns.
+- Marathi transcripts are weak until the AI4Bharat model is added.
+- Employee/client are guessed from the voices and what they say.
+- Hinglish English words may be written in Devanagari.
+- No employee scores, no price list checks yet (later stages).

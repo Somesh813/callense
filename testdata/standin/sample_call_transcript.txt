@@ -1,0 +1,47 @@
+[00:00] Employee: नमस्कार सर, मी राहुल बोलतोय, Shree Tiles मधून. तुम्ही काल website वर enquiry केली होती vitrified tiles साठी.
+[00:08] Customer: हां हां, बोला. मला hall आणि दोन bedroom साठी tiles पाहिजे होत्या.
+[00:14] Employee: Okay sir, एकूण area किती असेल अंदाजे?
+[00:17] Customer: साधारण बाराशे square feet असेल. Hall मोठा आहे, साडेपाचशे square feet.
+[00:25] Employee: बरं. तुम्हाला कुठली size पाहिजे? आमच्याकडे 2 by 2 आणि 2 by 4 दोन्ही आहेत.
+[00:31] Customer: 2 by 4 चांगली दिसते असं ऐकलंय. पण rate किती आहे?
+[00:36] Employee: 2 by 4 glossy finish मध्ये आमचा rate आहे पंचावन्न रुपये square foot, GST extra.
+[00:44] Customer: पंचावन्न? खूप जास्त आहे भाऊ. बाजूच्या दुकानात मला पंचेचाळीस रुपये सांगितले.
+[00:51] Employee: Sir, quality मध्ये फरक आहे. आमची tiles Morbi ची first quality आहे, warranty पण देतो दहा वर्षांची.
+[01:00] Customer: वो सब ठीक है, लेकिन budget का issue है. मेरा total budget डेढ़ लाख है, उसमें fitting भी आना चाहिए.
+[01:09] Employee: समझ गया सर. Fitting का हम अलग से charge करते हैं, बारह रुपये square foot.
+[01:15] Customer: तो total कितना होगा?
+[01:18] Employee: बाराशे square feet tiles, wastage मिलाके तेराशे, पंचावन्न के rate से इकहत्तर हज़ार पाँच सौ, plus GST अठारह percent. Fitting पंद्रह हज़ार छह सौ.
+[01:32] Customer: मतलब लगभग एक लाख के आसपास जाएगा GST के साथ.
+[01:36] Employee: हां सर, करीब एक लाख एक हज़ार. आपके budget में आ जाएगा.
+[01:41] Customer: Rate थोड़ा कम करो. पचास रुपये में दे दो, तो आज ही order करता हूँ.
+[01:47] Employee: Sir, पचास मुश्किल है. मैं manager से बात करके बावन रुपये तक कर सकता हूँ.
+[01:54] Customer: बावन? Hmm. और delivery कब तक होगी?
+[01:58] Employee: Stock में है sir, order confirm होने के बाद तीन दिन में delivery. Delivery free आहे pune city मध्ये.
+[02:07] Customer: आणि payment कसं करायचं?
+[02:10] Employee: Thirty percent advance, बाकी delivery च्या वेळी. Cash, UPI, cheque काहीही चालेल.
+[02:17] Customer: ठीक आहे. मला sample बघायचा आहे आधी. Showroom कुठे आहे तुमचा?
+[02:22] Employee: Baner road ला आहे sir, Balewadi phata च्या जवळ. तुम्ही उद्या येऊ शकता का?
+[02:28] Customer: उद्या नाही जमणार. शनिवारी सकाळी अकरा वाजता येतो.
+[02:33] Employee: Perfect sir, शनिवारी अकरा वाजता. मी तुमच्यासाठी तीन designs ready ठेवतो. तुमचं नाव काय sir?
+[02:40] Customer: मी सुनील देशमुख. Kothrud मध्ये flat आहे.
+[02:44] Employee: Thank you देशमुख साहेब. Floor चा color कुठला prefer कराल, light की dark?
+[02:50] Customer: Light पाहिजे. Ivory किंवा beige. Dark मध्ये धूळ लगेच दिसते.
+[02:56] Employee: बरोबर आहे sir. Ivory मध्ये आमचा best seller आहे, Marble look वाला. तो बावन्न ला देऊ.
+[03:03] Customer: आणि bathroom साठी anti-skid पण लागेल. तो rate काय?
+[03:08] Employee: Anti-skid 1 by 1, सत्तेचाळीस रुपये square foot. Bathroom चं area किती?
+[03:14] Customer: दोन bathroom, प्रत्येकी पन्नास square feet.
+[03:18] Employee: शंभर square feet, म्हणजे चार हजार सातशे होईल tiles चे.
+[03:23] Customer: एक काम करो, सब मिलाके final price बताओ. एक लाख में सब कुछ, GST के साथ.
+[03:30] Employee: Sir, एक लाख में GST के साथ थोड़ा tight है. एक लाख आठ हज़ार final कर देता हूँ, fitting के साथ.
+[03:38] Customer: नहीं नहीं, एक लाख तीन हज़ार. उससे ज़्यादा नहीं.
+[03:43] Employee: Sir, मैं manager से पूछ के आपको शाम तक call करता हूँ. Promise.
+[03:48] Customer: ठीक है. आणि मला quotation WhatsApp वर पाठवा.
+[03:52] Employee: नक्की sir. तुमचा WhatsApp number हाच आहे ना?
+[03:56] Customer: हो, हाच number. आणि हो, maintenance च्या tips पण सांगा.
+[04:01] Employee: Glossy tiles ला acid नका वापरू, फक्त mild cleaner. महिन्यातून एकदा mopping with warm water.
+[04:09] Customer: बरं. दुसऱ्या company ची tiles दहा वर्षांत crack होत नाहीत असं म्हणतात, तुमची?
+[04:15] Employee: आमची पण होत नाहीत sir, ten years warranty written मध्ये देतो. Bill सोबत warranty card मिळेल.
+[04:23] Customer: Okay. शनिवारी भेटूया मग. Sample बघून decide करतो.
+[04:27] Employee: नक्की sir. आज शाम तक final rate कळवतो आणि quotation पाठवतो. शनिवारी अकरा वाजता भेटूया.
+[04:35] Customer: ठीक आहे, bye.
+[04:37] Employee: Thank you sir, have a nice day.

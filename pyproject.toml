@@ -1,0 +1,9 @@
+[project]
+name = "callense"
+version = "0.1.0"
+description = "Offline call analysis for the office"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
